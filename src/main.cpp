@@ -1,4 +1,3 @@
-
 #include <Geode/modify/PlayerObject.hpp>
 
 using namespace geode::prelude;
@@ -28,7 +27,6 @@ class $modify(MyPlayerObject, PlayerObject) {
             fields->m_spinAngle -= 360.f;
         }
 
-        // Force-set every frame so it overrides the engine's own rotation logic
         this->setRotation(fields->m_spinAngle);
     }
 };
