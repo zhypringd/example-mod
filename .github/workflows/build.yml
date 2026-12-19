@@ -1,1 +1,20 @@
-t
+name: Build Always Spin
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    name: Build Android ARM64
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: geode-sdk/build-geode-mod-docker@v1
+        with:
+          target: android64
+          upload: true
