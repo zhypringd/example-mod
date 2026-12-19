@@ -1,17 +1,33 @@
+
 {
-	"geode": "$GEODE_VERSION",
-	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
-	},
-	"id": "$MOD_ID",
-	"name": "$MOD_NAME",
-	"version": "$MOD_VERSION",
-	"developer": "$MOD_DEVELOPER",
-	"description": "$MOD_DESCRIPTION",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
-	}
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "com.yourname.spinmod",
+    "name": "Always Spin",
+    "developer": "yourname",
+    "description": "Cube always spins, FPS independent",
+    "settings": {
+        "disable-block-spin": {
+            "name": "Disable Spin on Blocks",
+            "description": "When on, the cube only spins in the air like normal. When off, it always spins, even while standing on blocks.",
+            "type": "bool",
+            "default": false
+        },
+        "spin-speed": {
+            "name": "Spin Speed",
+            "description": "1 = normal ball spin speed, 10 = fastest.",
+            "type": "int",
+            "default": 1,
+            "min": 1,
+            "max": 10,
+            "control": {
+                "slider": true
+            }
+        }
+    }
 }
