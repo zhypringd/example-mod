@@ -1,25 +1,29 @@
-"settings": {
-    "enable-spin": {
-        "name": "Enable Ball-Style Spin",
-        "description": "Master switch. Turn off to disable the spin effect entirely.",
-        "type": "bool",
-        "default": true
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.209",
+        "android": "2.209",
+        "mac": "2.209"
     },
-    "disable-block-spin": {
-        "name": "Disable Spin on Blocks",
-        "description": "When on, the cube only spins while airborne, like normal. When off, it always spins, even on the ground.",
-        "type": "bool",
-        "default": false
-    },
-    "spin-speed": {
-        "name": "Spin Speed",
-        "description": "1 = normal ball spin speed, 10 = fastest.",
-        "type": "int",
-        "default": 1,
-        "min": 1,
-        "max": 10,
-        "control": {
-            "slider": true
-        }
-    }
-}
+    "version": "v1.0.0",
+    "id": "com.yourname.spinmod",
+    "name": "Always Spin",
+    "developer": "yourname",
+    "description": "Cube always spins, FPS independent",
+    "settings": {
+        "enable-spin": {
+            "name": "Enable Ball-Style Spin",
+            "description": "Master switch. Turn off to disable the spin effect entirely.",
+            "type": "bool",
+            "default": true
+        },
+        "disable-block-spin": {
+            "name": "Disable Spin on Blocks",
+            "description": "When on, the cube only spins while airborne, like normal. When off, it always spins, even on the ground.",
+            "type": "bool",
+            "default": false
+        },
+        "spin-speed": {
+            "name": "Spin Speed",
+            "description": "1 = normal ball spin speed, 10 = fastest.",
+            "type": "int",
